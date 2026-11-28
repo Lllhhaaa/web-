@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SZU Pulse — Shenzhen University Campus Social Platform</title>
+  <meta name="description" content="A modern HTML5 + CSS3 + JS campus social community platform built for Shenzhen University." />
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/messages.css" />
+  <link rel="stylesheet" href="css/checkin.css" />
+</head>
+<body>
+  <!-- Live Campus Activity Marquee Ticker -->
+  <div class="campus-ticker" role="region" aria-label="Live Campus Highlights">
+    <div class="ticker-label">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span id="tickerLabel">Campus Live</span>
+    </div>
+    <div class="ticker-track-wrap">
+      <div class="ticker-track" id="tickerTrack"></div>
+    </div>
+  </div>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#home" class="brand" id="brandHomeLink">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+          </svg>
+        </span>
+        <span class="brand-text-wrap">
+          <span id="brandNameText">SZU Pulse</span>
+          <span class="brand-sub" id="brandSubText">Campus Social Hub</span>
+        </span>
+      </a>
+
+      <div class="topbar-search">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="search" id="globalSearchInput" placeholder="Search moments, #topics, or students..." autocomplete="off" />
+        <button type="button" class="search-clear hidden" id="clearSearchBtn" aria-label="Clear search">&times;</button>
+      </div>
+
+      <div class="topbar-actions" id="topbarActions">
+        <button type="button" class="btn-icon" id="langToggleBtn" title="Switch Language (EN / 中文)">中</button>
+        <button type="button" class="btn-icon" id="themeToggleBtn" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">🌙</button>
+        <button type="button" class="btn-icon" id="topNotifBtn" title="Messages & Notifications" aria-label="Messages & Notifications">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+            <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+          </svg>
+          <span class="badge-count hidden" id="topNotifBadge">0</span>
+        </button>
+        <div id="authHeaderSlot" style="display:flex;align-items:center;gap:8px;"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main 3-Column Application Shell -->
+  <div class="app-shell">
+    <!-- Left Navigation Rail -->
+    <aside class="nav-rail" aria-label="Primary Navigation">
+      <nav class="card nav-menu" id="leftNavMenu"></nav>
+      <section class="card demo-card" id="demoSwitcherCard"></section>
+    </aside>
+
+    <!-- Primary Content Area -->
+    <main id="mainContent" tabindex="-1"></main>
+
+    <!-- Right Discovery & Community Rail -->
+    <aside class="right-rail" aria-label="Campus Discovery">
+      <!-- Teammate B Sidebar Widget Slot -->
+      <section class="card card-pad checkin-widget" id="checkinWidgetSlot"></section>
+
+      <!-- Live Auto-Updated Trending Ranking -->
+      <section class="card card-pad" id="hotRankingWidget"></section>
+
+      <!-- Interest-Based Personalized Recommendations -->
+      <section class="card card-pad" id="recommendedUsersWidget"></section>
+    </aside>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation"></nav>
+
+  <!-- Dynamic Modal, Lightbox & Toast Portals -->
+  <div id="modalRoot"></div>
+  <div id="lightboxRoot"></div>
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Classic defer scripts (works over both file:/// and HTTP/GitHub Pages without CORS issues) -->
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/seed-data.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/modules/messages.js"></script>
+  <script defer src="js/modules/checkin.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

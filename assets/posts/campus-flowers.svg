@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="spring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DBEAFE"/>
+      <stop offset="60%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#FCE7F3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#spring)"/>
+  <!-- Soft clouds -->
+  <g fill="#FFFFFF" opacity="0.85">
+    <ellipse cx="180" cy="110" rx="85" ry="28"/>
+    <ellipse cx="230" cy="100" rx="55" ry="26"/>
+    <ellipse cx="620" cy="135" rx="95" ry="30"/>
+  </g>
+  <!-- Campus pathway -->
+  <polygon points="340,290 460,290 660,500 140,500" fill="#E2E8F0"/>
+  <polygon points="390,290 410,290 430,500 370,500" fill="#F8FAFC" opacity="0.55"/>
+  <!-- Bougainvillea / Litchi Crimson blossoms archway -->
+  <g>
+    <circle cx="95" cy="185" r="95" fill="#BE123C" opacity="0.9"/>
+    <circle cx="195" cy="130" r="82" fill="#E11D48" opacity="0.88"/>
+    <circle cx="290" cy="175" r="68" fill="#F43F5E" opacity="0.82"/>
+    <circle cx="705" cy="175" r="102" fill="#BE123C" opacity="0.9"/>
+    <circle cx="595" cy="135" r="80" fill="#E11D48" opacity="0.88"/>
+    <circle cx="515" cy="185" r="62" fill="#FB7185" opacity="0.85"/>
+  </g>
+  <!-- Falling petals -->
+  <g fill="#E11D48" opacity="0.72">
+    <ellipse cx="340" cy="240" rx="8" ry="4" transform="rotate(28 340 240)"/>
+    <ellipse cx="435" cy="215" rx="7" ry="4" transform="rotate(-22 435 215)"/>
+    <ellipse cx="390" cy="340" rx="9" ry="4.5" transform="rotate(15 390 340)"/>
+    <ellipse cx="475" cy="395" rx="8" ry="4" transform="rotate(-35 475 395)"/>
+    <ellipse cx="295" cy="415" rx="7" ry="4" transform="rotate(40 295 415)"/>
+  </g>
+  <!-- Green grass banks -->
+  <path d="M0,335 Q120,305 245,355 L140,500 L0,500 Z" fill="#10B981" opacity="0.8"/>
+  <path d="M800,335 Q680,305 555,355 L660,500 L800,500 Z" fill="#059669" opacity="0.8"/>
+  <!-- Campus bench -->
+  <rect x="575" y="378" width="120" height="14" rx="4" fill="#78350F"/>
+  <rect x="580" y="396" width="110" height="10" rx="3" fill="#92400E"/>
+  <rect x="590" y="406" width="8" height="32" fill="#334155"/>
+  <rect x="672" y="406" width="8" height="32" fill="#334155"/>
+  <rect x="34" y="34" width="265" height="36" rx="18" fill="#9B1C31"/>
+  <text x="52" y="57" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">YUEHAI CAMPUS · BOUGAINVILLEA</text>
+</svg>

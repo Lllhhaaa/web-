@@ -1,0 +1,123 @@
+/* ==========================================================================
+   [TEAMMATE B MODULE] Daily Check-in & Campus Streaks Styles
+   File Owner: Teammate B (每日打卡签到与校园成就墙)
+   Modify and expand freely — styles are scoped to .checkin-* classes.
+   ========================================================================== */
+
+/* Compact Sidebar Promo Widget */
+.checkin-widget {
+  background: linear-gradient(145deg, var(--bg-surface) 0%, var(--brand-primary-soft) 100%);
+}
+
+.checkin-widget-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.checkin-streak-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-gold-soft);
+  color: var(--brand-gold);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+/* Full Check-in Page Layout */
+.checkin-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 22px;
+  background: linear-gradient(130deg, #9b1c31 0%, #c2410c 100%);
+  color: #fff;
+  border-radius: var(--radius-md);
+  margin-bottom: 16px;
+}
+
+.checkin-hero h2 {
+  margin: 0 0 4px;
+  font-size: 1.3rem;
+}
+
+.checkin-hero p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 0.88rem;
+}
+
+.checkin-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.checkin-day-cell {
+  aspect-ratio: 1;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-alt);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.checkin-day-cell.checked {
+  background: var(--brand-primary);
+  border-color: var(--brand-primary);
+  color: #fff;
+}
+
+.checkin-day-cell.today {
+  border: 2px solid var(--brand-gold);
+}
+
+.badge-shelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.achievement-card {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-alt);
+  text-align: center;
+}
+
+.achievement-card.unlocked {
+  background: var(--bg-surface);
+  border-color: var(--brand-gold);
+  box-shadow: var(--shadow-xs);
+}
+
+.achievement-icon {
+  font-size: 1.7rem;
+  margin-bottom: 6px;
+}
+
+.achievement-name {
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.achievement-desc {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-top: 3px;
+}

@@ -1,0 +1,155 @@
+/* ==========================================================================
+   [TEAMMATE A MODULE] Private Messages & Notification Center Styles
+   File Owner: Teammate A (私信聊天与消息通知中心)
+   Modify and expand freely — styles are scoped to .msg-* classes.
+   ========================================================================== */
+
+.msg-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.msg-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.msg-split {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  min-height: 460px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--bg-surface);
+}
+
+.msg-thread-list {
+  border-right: 1px solid var(--border-subtle);
+  background: var(--bg-surface-alt);
+  display: flex;
+  flex-direction: column;
+}
+
+.msg-thread-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: none;
+  border-bottom: 1px solid var(--border-subtle);
+  background: transparent;
+  width: 100%;
+  text-align: left;
+}
+
+.msg-thread-item:hover,
+.msg-thread-item.active {
+  background: var(--bg-surface);
+}
+
+.msg-thread-item.active {
+  border-left: 3px solid var(--brand-primary);
+}
+
+.msg-chat-pane {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.msg-chat-top {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.msg-bubble-list {
+  flex: 1;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  max-height: 320px;
+}
+
+.msg-bubble {
+  max-width: 74%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.msg-bubble.incoming {
+  align-self: flex-start;
+  background: var(--bg-surface-alt);
+  color: var(--text-primary);
+  border-bottom-left-radius: 4px;
+}
+
+.msg-bubble.outgoing {
+  align-self: flex-end;
+  background: var(--brand-primary);
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+.msg-composer {
+  padding: 12px 14px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  gap: 8px;
+}
+
+.notif-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notif-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+.notif-card.unread {
+  border-left: 4px solid var(--brand-primary);
+  background: var(--brand-primary-soft);
+}
+
+.module-todo-banner {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px dashed var(--color-info);
+  background: var(--color-info-soft);
+  font-size: 0.82rem;
+  color: var(--text-primary);
+}
+
+.module-todo-banner strong {
+  color: var(--color-info);
+}
+
+@media (max-width: 760px) {
+  .msg-split {
+    grid-template-columns: 1fr;
+  }
+  .msg-thread-list {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+}

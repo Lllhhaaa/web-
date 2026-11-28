@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="table" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#table)"/>
+  <!-- Woven placemat -->
+  <rect x="65" y="45" width="670" height="410" rx="28" fill="#FFFBEB" stroke="#F59E0B" stroke-width="3" stroke-dasharray="10 6"/>
+  <!-- Bamboo steamer 1 -->
+  <circle cx="290" cy="255" r="142" fill="#D97706"/>
+  <circle cx="290" cy="255" r="128" fill="#F59E0B"/>
+  <circle cx="290" cy="255" r="114" fill="#FEF3C7"/>
+  <!-- Steamer slats -->
+  <g stroke="#FDE68A" stroke-width="5">
+    <line x1="185" y1="220" x2="395" y2="220"/>
+    <line x1="180" y1="255" x2="400" y2="255"/>
+    <line x1="185" y1="290" x2="395" y2="290"/>
+  </g>
+  <!-- 3 Dim sum dumplings -->
+  <g fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2">
+    <ellipse cx="245" cy="225" rx="34" ry="26"/>
+    <ellipse cx="332" cy="225" rx="34" ry="26"/>
+    <ellipse cx="290" cy="296" rx="36" ry="27"/>
+  </g>
+  <g fill="#FB7185" opacity="0.8">
+    <circle cx="245" cy="222" r="9"/>
+    <circle cx="332" cy="222" r="9"/>
+    <circle cx="290" cy="292" r="10"/>
+  </g>
+  <!-- Iced lemon tea cup -->
+  <g transform="translate(530, 120)">
+    <rect x="0" y="30" width="132" height="190" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+    <rect x="8" y="65" width="116" height="145" rx="12" fill="#B45309" opacity="0.88"/>
+    <circle cx="52" cy="115" r="26" fill="#FDE047" stroke="#FEF08A" stroke-width="4"/>
+    <circle cx="88" cy="158" r="22" fill="#FDE047" stroke="#FEF08A" stroke-width="3"/>
+    <rect x="78" y="-12" width="12" height="130" rx="5" fill="#9B1C31" transform="rotate(14 84 40)"/>
+    <!-- Ice cubes -->
+    <rect x="26" y="74" width="26" height="24" rx="5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="82" y="82" width="24" height="24" rx="5" fill="#FFFFFF" opacity="0.4"/>
+  </g>
+  <!-- Chopsticks -->
+  <line x1="450" y1="418" x2="700" y2="352" stroke="#78350F" stroke-width="8" stroke-linecap="round"/>
+  <line x1="455" y1="434" x2="705" y2="372" stroke="#92400E" stroke-width="8" stroke-linecap="round"/>
+  <!-- Rating pill -->
+  <rect x="96" y="74" width="290" height="40" rx="20" fill="#9B1C31"/>
+  <text x="116" y="100" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">LITCHI HILLS CANTEEN · 9.5 / 10</text>
+</svg>

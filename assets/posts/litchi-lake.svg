@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="45%" stop-color="#9B1C31"/>
+      <stop offset="78%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#881337" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="55%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="310" fill="url(#sky)"/>
+  <circle cx="430" cy="240" r="95" fill="url(#sun)"/>
+  <circle cx="430" cy="240" r="44" fill="#FFFBEB" opacity="0.95"/>
+  <!-- Distant Nanshan skyline silhouette -->
+  <path d="M0,310 L0,255 Q90,220 185,250 T360,245 Q460,210 560,250 T800,240 L800,310 Z" fill="#4C1D3D" opacity="0.72"/>
+  <rect x="615" y="210" width="26" height="95" fill="#31102F" opacity="0.85"/>
+  <rect x="648" y="185" width="32" height="120" fill="#2A0E29" opacity="0.9"/>
+  <rect x="688" y="220" width="22" height="85" fill="#31102F" opacity="0.85"/>
+  <rect x="716" y="198" width="28" height="107" fill="#2A0E29" opacity="0.9"/>
+  <!-- Litchi Pavilion silhouette -->
+  <path d="M120,295 L230,295 L220,275 L130,275 Z" fill="#230B20"/>
+  <path d="M105,275 Q175,248 245,275 Z" fill="#1A0718"/>
+  <rect x="145" y="275" width="7" height="35" fill="#230B20"/>
+  <rect x="198" y="275" width="7" height="35" fill="#230B20"/>
+  <!-- Lake surface -->
+  <rect y="305" width="800" height="195" fill="url(#water)"/>
+  <!-- Golden ripples -->
+  <g fill="#FDE68A" opacity="0.65">
+    <rect x="385" y="322" width="90" height="4" rx="2"/>
+    <rect x="360" y="338" width="140" height="4" rx="2" opacity="0.8"/>
+    <rect x="395" y="355" width="75" height="3.5" rx="2"/>
+    <rect x="345" y="374" width="165" height="3.5" rx="2" opacity="0.55"/>
+    <rect x="388" y="394" width="92" height="3" rx="2" opacity="0.45"/>
+    <rect x="405" y="416" width="56" height="3" rx="2" opacity="0.35"/>
+  </g>
+  <!-- Foreground litchi foliage -->
+  <g fill="#160818">
+    <circle cx="30" cy="480" r="85"/>
+    <circle cx="115" cy="500" r="70"/>
+    <circle cx="765" cy="485" r="95"/>
+    <circle cx="670" cy="510" r="75"/>
+  </g>
+  <!-- Birds -->
+  <g stroke="#2A0E29" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M265,155 Q273,146 281,155 Q289,146 297,155"/>
+    <path d="M310,130 Q316,123 322,130 Q328,123 334,130"/>
+    <path d="M510,165 Q517,157 524,165 Q531,157 538,165"/>
+  </g>
+  <!-- Subtle photo caption badge -->
+  <rect x="28" y="28" width="214" height="34" rx="17" fill="#0F172A" fill-opacity="0.45"/>
+  <text x="46" y="50" fill="#FFFBEB" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="0.5">WENSHAN LAKE · 18:14</text>
+</svg>
